@@ -1,6 +1,6 @@
 Example
 
--XX:+PrintSafepointStatistics -XX:PrintSafepointStatisticsCount=1
+`-XX:+PrintSafepointStatistics -XX:PrintSafepointStatisticsCount=1`
 ```
          vmop                    [threads: total initially_running wait_to_block]    [time: spin block sync cleanup vmop] page_trap_count
 3.330: no vm operation                  [       9          0              1    ]      [     0     0     0     0     0    ]  0   
