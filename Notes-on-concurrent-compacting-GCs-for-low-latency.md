@@ -10,7 +10,7 @@ Both of these are certainly going to stir up a new round of interest in low-late
 
 [Azul Systems](https://www.azul.com/) has been in the low-latency GC business for over 10 years now, with its first versions of products using the Pauseless GC Algorithm [7], with hardware acceleration in Azul's Vega hardware; and later a generational version of that algorithm, called "C4" (Continuously Concurrent Compacting Collector) [7], implemented in both later versions of the Azul VM for Vega, and in pure software targeting Linux/x86-64. The C4 GC in Zing JVM has been running in production serving lots of customers for years now, and is battle proven to be a mature collector.
 
-Also in the arena, Red Hat's new [Shenandoah GC](http://openjdk.java.net/projects/shenandoah/) for the HotSpot VM, which has improved a lot in the past year, gradually growing into a stable and mature contender. And if we count the Android Runtime as a JVM-like thing, recent versions of it also offers a concurrent compacting GC for low-latency scenarios, called the "Concurrent Copying" collector [9].
+Also in the arena, Red Hat's new [Shenandoah GC](http://openjdk.java.net/projects/shenandoah/) for the HotSpot VM, which has improved a lot in the past year, gradually growing into a stable and mature contender. And if we count the [Android Runtime](https://source.android.com/devices/tech/dalvik/) as a JVM-like thing, recent versions of it also offers a concurrent compacting GC for low-latency scenarios, called the "Concurrent Copying" collector [9].
 
 Lots of players in town now. It's super exciting times for a VM enthusiast like me, especially when a lot of the collectors above are actually open source or in the process of being open sourced.
 
